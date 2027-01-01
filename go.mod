@@ -42,7 +42,7 @@ require (
 	github.com/v2fly/struc v0.0.0-20241227015403-8e8fa1badfd6
 	github.com/vincent-petithory/dataurl v1.0.0
 	github.com/xiaokangwang/VLite v0.0.0-20231225174116-75fa4b06e9f2
-	github.com/xssnick/raptorq v1.6.0
+	github.com/xssnick/raptorq v1.7.0
 	github.com/xtaci/smux v1.5.62
 	go.starlark.net v0.0.0-20261021141710-4f4267fb140d
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
